@@ -8,7 +8,7 @@ You can now download and install the package through Command Palette.
 1. Press `Ctrl+Shipt+P`, to open the Command Palette.
 2. Search `Package Control: Install Package`.
 3. Search for `PLI10`, and dwoanload it.
-Now it is available through the availabe languages as Piranha!
+Now it is available through the availabe languages as PLI10!
 
 ### 2. **Manual Installation**
 
